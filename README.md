@@ -15,3 +15,5 @@ MAKEFUN_OUTPUT_DIR=/tmp/out node --experimental-strip-types main.ts
 ```
 
 The program self-tests its entry (one sentence, 1–180 chars, names a side, gives a reason, rejects hedges and over-length text), writes `/output/entry.txt`, reads it back, and prints the character and byte counts.
+
+[Bounty page](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
